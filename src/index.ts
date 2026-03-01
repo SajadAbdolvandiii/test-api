@@ -18,7 +18,7 @@ if (!Number.isInteger(port) || port < 1 || port > 65535) {
 const corsOrigin = process.env.CORS_ORIGIN;
 app.use(
   cors({
-    origin: corsOrigin ? corsOrigin.split(",") : [],
+    origin: corsOrigin ? corsOrigin.split(",") : true,
   }),
 );
 app.use(helmet());
